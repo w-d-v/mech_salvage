@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local MegaMek source checkouts and build outputs
+/megamek/
+/megameklab/
+/mm-data/
+
+# Generated catalog exports and downloaded/source data
+/salvage_import/*.csv
+*.zip
+*.log

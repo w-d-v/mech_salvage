@@ -1,8 +1,8 @@
 # Project status
 
-## Workbook status
+## Live workbook
 
-The work described here is implemented in a user-owned spreadsheet. Users should create their own Google Sheet or upload a compatible workbook copy to their own Drive; this public repository does not include an individual workbook link.
+BattleTech Salvage Tracker: https://docs.google.com/spreadsheets/d/1b1af6iVcDtDNAvxrVwtvxGcZgc5DhdGhajJoDTFPwhg/edit?usp=sharing
 
 ## Work recorded
 

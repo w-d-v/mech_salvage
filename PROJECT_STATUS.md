@@ -1,8 +1,5 @@
 # Project status
 
-## Live workbook
-
-BattleTech Salvage Tracker: https://docs.google.com/spreadsheets/d/1b1af6iVcDtDNAvxrVwtvxGcZgc5DhdGhajJoDTFPwhg/edit?usp=sharing
 
 ## Work recorded
 
